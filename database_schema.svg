@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f8f9fa" />
+  
+  <!-- Title -->
+  <text x="400" y="40" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" fill="#333">Library Management System - Database Schema</text>
+  
+  <!-- Books Table -->
+  <rect x="100" y="100" width="200" height="150" rx="5" ry="5" fill="#e3f2fd" stroke="#1565c0" stroke-width="2" />
+  <text x="200" y="130" font-family="Arial" font-size="18" font-weight="bold" text-anchor="middle" fill="#1565c0">books</text>
+  <line x1="100" y1="140" x2="300" y2="140" stroke="#1565c0" stroke-width="2" />
+  <text x="110" y="165" font-family="Arial" font-size="14" fill="#333">bid VARCHAR(20) PK</text>
+  <text x="110" y="190" font-family="Arial" font-size="14" fill="#333">title VARCHAR(100)</text>
+  <text x="110" y="215" font-family="Arial" font-size="14" fill="#333">author VARCHAR(100)</text>
+  <text x="110" y="240" font-family="Arial" font-size="14" fill="#333">status VARCHAR(20)</text>
+  
+  <!-- Books Issued Table -->
+  <rect x="500" y="100" width="200" height="150" rx="5" ry="5" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2" />
+  <text x="600" y="130" font-family="Arial" font-size="18" font-weight="bold" text-anchor="middle" fill="#2e7d32">books_issued</text>
+  <line x1="500" y1="140" x2="700" y2="140" stroke="#2e7d32" stroke-width="2" />
+  <text x="510" y="165" font-family="Arial" font-size="14" fill="#333">issue_id INT PK</text>
+  <text x="510" y="190" font-family="Arial" font-size="14" fill="#333">bid VARCHAR(20) FK</text>
+  <text x="510" y="215" font-family="Arial" font-size="14" fill="#333">issuedto VARCHAR(100)</text>
+  <text x="510" y="240" font-family="Arial" font-size="14" fill="#333">issued_date DATETIME</text>
+  
+  <!-- Store Value Table -->
+  <rect x="300" y="350" width="200" height="175" rx="5" ry="5" fill="#fff3e0" stroke="#e65100" stroke-width="2" />
+  <text x="400" y="380" font-family="Arial" font-size="18" font-weight="bold" text-anchor="middle" fill="#e65100">store_value</text>
+  <line x1="300" y1="390" x2="500" y2="390" stroke="#e65100" stroke-width="2" />
+  <text x="310" y="415" font-family="Arial" font-size="14" fill="#333">transaction_id INT PK</text>
+  <text x="310" y="440" font-family="Arial" font-size="14" fill="#333">bid VARCHAR(20) FK</text>
+  <text x="310" y="465" font-family="Arial" font-size="14" fill="#333">issuedto VARCHAR(100)</text>
+  <text x="310" y="490" font-family="Arial" font-size="14" fill="#333">issued_date DATETIME</text>
+  <text x="310" y="515" font-family="Arial" font-size="14" fill="#333">return_date DATETIME</text>
+  
+  <!-- Relationships -->
+  <!-- Books to Books Issued -->
+  <line x1="300" y1="175" x2="500" y2="175" stroke="#333" stroke-width="2" />
+  <polygon points="490,170 500,175 490,180" fill="#333" />
+  
+  <!-- Books to Store Value -->
+  <line x1="200" y1="250" x2="200" y2="437" stroke="#333" stroke-width="2" />
+  <line x1="200" y1="437" x2="300" y2="437" stroke="#333" stroke-width="2" />
+  <polygon points="290,432 300,437 290,442" fill="#333" />
+  
+  <!-- Legend -->
+  <rect x="600" y="500" width="150" height="80" rx="5" ry="5" fill="white" stroke="#333" stroke-width="1" />
+  <text x="675" y="520" font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">Legend</text>
+  <line x1="610" y1="530" x2="690" y2="530" stroke="#333" stroke-width="1" />
+  
+  <rect x="610" y="540" width="15" height="15" fill="#e3f2fd" stroke="#1565c0" stroke-width="1" />
+  <text x="635" y="552" font-family="Arial" font-size="12" fill="#333">Primary Table</text>
+  
+  <rect x="610" y="565" width="15" height="15" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1" />
+  <text x="635" y="577" font-family="Arial" font-size="12" fill="#333">Related Table</text>
+</svg>

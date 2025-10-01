@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Code Snippets</h1>
+    <pre>
+        <code>
+            DELETE FROM table_name WHERE bid = %s;
+            # Example Python code
+            deleteSql = f"DELETE FROM {store} WHERE bid = %s"
+            cur.execute(deleteSql, (bid_int,))
+            con.commit()
+            # Example Python code
+            cur.execute(f"SELECT issuedto FROM {issueTable} WHERE bid = '{bid}' AND return_date IS NULL")
+            cur.execute(f"SELECT issuedto FROM {store} WHERE bid = '{bid}' AND return_date IS NULL")
+            issued_to = cur.fetchone()
+            updateReturnDate = f"delete from {issueTable} WHERE bid = '{bid}'"
+            updateReturnDate = f"UPDATE {store} SET return_date = '{return_date}' WHERE bid = '{bid}'"
+        </code>
+    </pre>
+</body>
+</html>
